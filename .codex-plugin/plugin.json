@@ -33,6 +33,7 @@
     "websiteURL": "https://askpull.app/en",
     "privacyPolicyURL": "https://askpull.app/en/privacy",
     "termsOfServiceURL": "https://askpull.app/en/terms",
+    "composerIcon": "./assets/logo.png",
     "logo": "./assets/logo.png",
     "defaultPrompt": [
       "Does AI recommend my brand? Quote the price first.",
