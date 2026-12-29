@@ -1,0 +1,31 @@
+{
+  "name": "askpull",
+  "owner": {
+    "name": "AskPull",
+    "email": "support@askpull.app"
+  },
+  "metadata": {
+    "description": "The official AskPull plugin"
+  },
+  "plugins": [
+    {
+      "name": "askpull",
+      "source": "./",
+      "description": "Ask Doubao, DeepSeek, Yuanbao, Qwen, ChatGPT, Gemini and other AI platforms from your coding agent. See the full answers, the pages they cite, what they searched for and how often a brand comes up.",
+      "category": "marketing",
+      "keywords": [
+        "ai-visibility",
+        "geo",
+        "aeo",
+        "doubao",
+        "deepseek",
+        "chatgpt",
+        "google-ai-overviews",
+        "citations",
+        "brand-monitoring",
+        "query-fan-out",
+        "mcp"
+      ]
+    }
+  ]
+}

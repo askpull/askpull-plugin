@@ -1,0 +1,33 @@
+{
+  "name": "askpull",
+  "displayName": "AskPull",
+  "version": "1.0.0",
+  "description": "Ask Doubao, DeepSeek, Yuanbao, Qwen, ChatGPT, Gemini and other AI platforms from your coding agent. See the full answers, the pages they cite, what they searched for and how often a brand comes up.",
+  "author": {
+    "name": "AskPull",
+    "email": "support@askpull.app"
+  },
+  "homepage": "https://askpull.app/en/mcp",
+  "repository": "https://github.com/askpull/askpull-plugin",
+  "license": "MIT",
+  "keywords": [
+    "ai-visibility",
+    "geo",
+    "aeo",
+    "doubao",
+    "deepseek",
+    "chatgpt",
+    "google-ai-overviews",
+    "citations",
+    "brand-monitoring",
+    "query-fan-out",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg",
+  "skills": "./skills/",
+  "mcpServers": {
+    "askpull": {
+      "url": "https://mcp.askpull.app/mcp"
+    }
+  }
+}
